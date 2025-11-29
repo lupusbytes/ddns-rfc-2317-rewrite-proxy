@@ -1,9 +1,9 @@
 # ddns-rfc2317-rewrite-proxy
 
-`ddns-rfc2317-rewrite-proxy` is a lightweight reverse DDNS rewrite proxy designed to be used alongside [Kea DHCP](https://www.isc.org/kea/).  
+`ddns-rfc2317-rewrite-proxy` is a lightweight reverse DDNS rewrite proxy designed to be used alongside [Kea&nbsp;DHCP](https://www.isc.org/kea/).  
 It re-introduces a feature available in ISC DHCP: the ability to override the default reverse DNS domain for dynamically generated PTR records.
 
-This functionality is essential for delegating reverse DNS zones below octet boundaries, as described in [RFC 2317](https://datatracker.ietf.org/doc/html/rfc2317).
+This functionality is essential for delegating reverse DNS zones below octet boundaries, as described in [RFC&nbsp;2317](https://datatracker.ietf.org/doc/html/rfc2317).
 
 ## Background
 
